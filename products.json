@@ -1,0 +1,54 @@
+[
+
+
+    
+    {
+        "id" : 1,
+        "name":"Double Beef Burger",
+        "price" : "\u20B9 499",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/burger.png"
+    },
+    {
+        "id" : 2,
+        "name":"Chicken Roll",
+        "price" : "\u20B9 399",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/chicken-roll.png"
+    },
+    {
+        "id" : 3,
+        "name":"Fried Chicken",
+        "price" : "\u20B9 299",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/fried-chicken.png"
+    }
+    ,
+    {
+        "id" : 4,
+        "name":"Lasagna",
+        "price" : "\u20B9 159",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/lasagna.png"
+    },
+    {
+        "id" : 5,
+        "name":"Pizza",
+        "price" : "\u20B9 80",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/pizza.png"
+    },
+    {
+        "id" : 6,
+        "name":"Sandwich",
+        "price" : "\u20B9 199",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/sandwich.png"
+    }
+    ,{
+        "id" : 7,
+        "name":"Spaghetti",
+        "price" : "\u20B9 399",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/spaghetti.png"
+    }
+    ,{
+        "id" : 8,
+        "name":"Spring roll",
+        "price" : "\u20B9 99",
+        "image": "./assets/images/Food Delivery Website Images-20251026T124331Z-1-001/Food Delivery Website Images/spring-roll.png"
+    }
+]
